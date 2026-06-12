@@ -1,0 +1,20 @@
+<?php
+$matriks = array(
+    array(4,9,11),
+    array(9,0.2,1),
+    array(5,10,3)
+
+);
+
+echo $matriks[2][1];
+
+"<br/>";
+$matriks = array(
+    array(8,3,0),
+    array(11,5,2)
+);
+$barisbaru = array(7,3,1);
+array_push($matriks,$barisbaru);
+
+echo $matriks[0][2];
+?>
